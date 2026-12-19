@@ -1,10 +1,10 @@
 {
   "name": "CypherX",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "description": "The best Whatsapp bot",
   "main": "cypher.js",
   "engines": {
-    "node": ">=20 <25"
+    "node": ">=22.5 <25"
   },
   "config": {
     "allow-git": "all",
@@ -14,28 +14,24 @@
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon cypher.js",
-    "stop": "pkill -f node",
-    "restart": "pkill -f node && npm start",
-    "audit": "node scripts/audit-plugins.js",
-    "test:media": "node scripts/test-media.js",
-    "test:lidmap": "node scripts/test-lidmap.js",
-    "test:dashboard": "node scripts/test-dashboard.js",
-    "smoke": "node scripts/regression.js",
-    "test": "echo \"no tests\""
+    "stop": "pkill -f \"node index.js\" || true",
+    "restart": "pkill -f \"node index.js\" || true; sleep 1; npm start",
+    "audit": "node scripts/audit-globals.js",
+    "lint": "eslint .",
+    "smoke": "node scripts/audit-globals.js && eslint . && node scripts/regression.js",
+    "test:phase3": "node scripts/test-phase3.js",
+    "test:commands": "node scripts/test-commands.js",
+    "test": "npm run smoke"
   },
-  "author": "Tylor",
+  "author": "GoodnessTech",
   "allowScripts": {
-    "@google/genai": true,
     "@whiskeysockets/baileys": true,
     "core-js": true,
     "protobufjs": true,
     "sleep": true
   },
   "dependencies": {
-    "@google/genai": "^1.25.0",
-    "@whiskeysockets/baileys": "npm:@tristancage/baileys@6.8.1",
-    "music-metadata": "11.12.1",
-    "acrcloud": "^1.4.0",
+    "@whiskeysockets/baileys": "npm:@tristancage/baileys@6.8.9",
     "adm-zip": "^0.5.16",
     "archiver": "^8.0.0",
     "audio-decode": "^2.2.3",
@@ -45,37 +41,35 @@
     "check-disk-space": "^3.3.1",
     "cheerio": "^1.1.0",
     "dotenv": "^16.5.0",
-    "express": "^4.19.2",
+    "express": "^5.1.0",
     "extract-zip": "^2.0.1",
     "file-type": "^16.5.3",
     "fluent-ffmpeg": "^2.1.3",
-    "form-data": "^4.0.0",
     "google-tts-api": "^2.0.2",
     "human-readable": "^0.2.1",
-    "jimp": "latest",
+    "jimp": "1.6.1",
     "js-confuser": "^2.0.0",
     "jspdf": "^3.0.1",
-    "lodash": "^4.17.21",
     "lolcatjs": "^2.4.3",
     "mathjs": "^14.6.0",
     "megajs": "^1.3.2",
-    "moment-timezone": "^0.5.45",
     "multer": "^2.4.0",
     "node-cache": "^5.1.2",
     "node-fetch": "^2.7.0",
     "node-os-utils": "^1.3.6",
     "node-webpmux": "^3.1.0",
-    "performance-now": "^2.1.0",
     "pg": "^8.14.1",
     "pino": "^8.14.1",
     "sequelize": "^6.37.5",
     "sharp": "^0.35.4",
-    "sql.js": "^1.14.2",
     "systeminformation": "^5.27.7",
+    "undici": "^7.29.0",
     "yt-search": "^2.12.1",
-    "ytdl-core": "latest"
+    "ytdl-core": "4.11.5"
   },
   "devDependencies": {
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "nodemon": "^2.0.19"
   }
 }
