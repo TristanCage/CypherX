@@ -77,7 +77,7 @@ To pair your device, **visit [cypherx.site](https://cypherx.site) to continue**.
 4. Add environment variables:
    - `SESSION_ID` — required (get one from the [pairing site](https://cypherx.site))
    - `DATABASE_URL` — optional, for PostgreSQL persistence
-5. Deploy. After the first deploy, updates roll out by pushing to `main` (or deploy a fresh copy from the [latest release](https://github.com/TristanCage/CypherX/releases)).
+5. Deploy.
 
 ## Requirements
 
