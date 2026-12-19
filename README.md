@@ -56,7 +56,6 @@ To pair your device, **visit [cypherx.site](https://cypherx.site) to continue**.
 ## Download
 
 - Latest build: [cypherx.site/download](https://cypherx.site/download)
-- The server always serves a flat ZIP (no nested folders to rearrange).
 - Past builds and changelog: [releases page](https://github.com/TristanCage/CypherX/releases)
 
 ## <a id="deploy"></a>Deploy
