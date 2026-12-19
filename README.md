@@ -25,7 +25,7 @@ Professional WhatsApp automation with 787+ commands, on-demand pairing, and one-
 | Releases | [All releases](https://github.com/TristanCage/CypherX/releases) |
 | Support group | [t.me/cypherx_support](https://t.me/cypherx_support) |
 
-## Latest release — v1.9.1
+## Latest release — v1.9.2
 
 Update from inside the bot with any of:
 
@@ -65,14 +65,25 @@ To pair your device, **visit [cypherx.site](https://cypherx.site) to continue**.
 | -------- | --- |
 | Heroku | [Deploy with template](https://dashboard.heroku.com/new?template=https://github.com/TristanCage/CypherX) |
 | Replit | [Run on Replit](https://repl.it/github/TristanCage/CypherX) |
-| Railway | Coming soon |
+| Railway | Deploy from GitHub repo — [Railway](#railway) below |
 | Martian | [platform.cypherx.store](https://platform.cypherx.store/) |
 | JuneX | [host.junex.space/templates/cypherx](https://host.junex.space/templates/cypherx) |
 | VPS / panel | [Install script](https://cypherx.site/install) — tab per platform (Windows, VPS, Termux, PM2, Panel) |
 
+## <a id="railway"></a>Railway deployment
+
+1. Fork (or connect) this repository: [TristanCage/CypherX](https://github.com/TristanCage/CypherX).
+2. In Railway, create a new project and choose **Deploy from GitHub repo**, then select your fork's `main` branch.
+3. The repo ships `railway.json` + `nixpacks.toml`, so Railway installs the build packages (ffmpeg, imagemagick, libwebp) and starts the bot with `node index.js` automatically — no extra build/start settings needed.
+4. Add environment variables:
+   - `SESSION_ID` — required (get one from the [pairing site](https://cypherx.site))
+   - `DATABASE_URL` — optional, for PostgreSQL persistence
+5. Deploy. After the first deploy, updates roll out by pushing to `main` (or deploy a fresh copy from the [latest release](https://github.com/TristanCage/CypherX/releases)).
+
 ## Requirements
 
 - Session ID (from the [pairing site](https://cypherx.site))
+- Node.js 22.5 or newer
 - Bot name
 - Bot repository link or bot file
 - Minimum **30 Coins Balance**
