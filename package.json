@@ -1,6 +1,6 @@
 {
   "name": "CypherX",
-  "version": "1.9.2",
+  "version": "1.9.2-beta",
   "description": "The best Whatsapp bot",
   "main": "cypher.js",
   "engines": {
