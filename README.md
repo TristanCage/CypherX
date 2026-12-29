@@ -1,4 +1,4 @@
-# CYPHER-X WhatsApp Bot
+# BRIGHTON CYPHER-X WhatsApp Bot
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=35&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=CYPHER+X+BOT;WhatsApp+Automation+System;787%2B+Commands;Easy+Deployment"/>
@@ -39,7 +39,7 @@ Or deploy a fresh copy (see [Deploy](#deploy) below). Full changelog lives on th
 
 Highlights:
 
-- Usernames (`.setusername`, `.myusername`, `.delusername`, `.checkusername`)
+- Usernames (`.BRIGHTON`, `.MREMEX`, `.delusername`, `.checkusername`)
 - Native group and channel status (`.togroupstatus`, `.tochannelstatus`)
 - Scheduled messages (`.schedulemsg`, `.schedules`, `.unschedule`)
 - vCards and reports (`.report`, `.reportuser`, `.reportgroup`, `.reportcontact`, `.reportblock`)
